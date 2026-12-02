@@ -31,15 +31,13 @@ This is a **paper-trading record**: simulated results in a broker paper account.
 | Phase 1 — development | Apr–Aug 2026 | 7.31% (guards still being completed) |
 | Phase 2 — full guards | Sep–Oct 2026 | 4.94% |
 
-Phase 2 is the period in which the full risk-guard and exit framework was active. The phases are shown separately because the system was still being built during Phase 1.
-
-Illustrative annualised rate of the period: about 26% (simple annualisation of the period to date only — **not** a forecast).
+Phase 2 is the later period, after most risk controls and exit checks had been built. The phases are shown separately because the system was still being developed during Phase 1.
 
 ---
 
 ## How the process works (high level)
 
-- **Selection:** rules-based screen (growth, profitability, trend, market-cycle conditions). Exact thresholds are not published.
+- **Selection:** defined criteria (growth, profitability, leverage, trend), applied by the operator with a screening script. Exact thresholds are not published.
 - **Income:** covered calls on eligible holdings under defined rules.
 - **Risk:** each holding is checked daily against defined exit rules; when a rule triggers, the operator exits the position.
 
