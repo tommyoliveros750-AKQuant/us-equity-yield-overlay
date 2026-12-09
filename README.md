@@ -29,7 +29,7 @@ This is a **paper-trading record**: simulated results in a broker paper account.
 | Phase | Period | Max drawdown (daily closes) |
 |-------|--------|-----------------------------|
 | Phase 1 — development | Apr–Aug 2026 | 7.31% (guards still being completed) |
-| Phase 2 — full guards | Sep–Oct 2026 | 4.94% |
+| Phase 2 — full guards | Sep 2026 to present | 4.94% |
 
 Phase 2 is the later period, after most risk controls and exit checks had been built. The phases are shown separately because the system was still being developed during Phase 1.
 
