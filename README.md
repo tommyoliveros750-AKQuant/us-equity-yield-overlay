@@ -64,6 +64,7 @@ Tickers are not published. Stock 5 illustrates process: exit rules applied as de
 
 ### Limitations of paper-trading results
 
+- Option trades have been a net cost to date (about -$5.9k realised), mainly from buying back calls after rallies; most returns come from share price gains.
 No real money was at risk. Live trading can differ on fills, costs, taxes, slippage, option assignment and market impact. Results do not reflect the pressure of trading real capital. **Past performance is not a reliable indicator of future results.**
 
 --- 
