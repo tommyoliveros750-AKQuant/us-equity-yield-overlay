@@ -15,11 +15,11 @@ This is a **paper-trading record**: simulated results in a broker paper account.
 
 | Metric | Value |
 |--------|--------|
-| As of | 14 December 2026 |
-| Track record start | 17 April 2026 |
+| As of | 15 December 2026 |
+| Track record start | 21 April 2026 |
 | Starting capital | $100,000 |
-| Current NAV | $111,786.53 |
-| Return since start | +11.79% |
+| Current NAV | $110,005.14 |
+| Return since start | +10.01% |
 | Peak NAV | $116,845.16 |
 | Maximum drawdown (daily closes, broker history) | 7.31% |
 | Strategy | Quality equities + covered-call income |
@@ -29,7 +29,7 @@ This is a **paper-trading record**: simulated results in a broker paper account.
 | Phase | Period | Max drawdown (daily closes) |
 |-------|--------|-----------------------------|
 | Phase 1 — development | Apr–Aug 2026 | 7.31% (guards still being completed) |
-| Phase 2 — full guards | Sep 2026 to present | 4.94% |
+| Phase 2 — full guards | Sep 2026 to present | 5.85% |
 
 Phase 2 is the later period, after most risk controls and exit checks had been built. The phases are shown separately because the system was still being developed during Phase 1.
 
