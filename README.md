@@ -15,11 +15,11 @@ This is a **paper-trading record**: simulated results in a broker paper account.
 
 | Metric | Value |
 |--------|--------|
-| As of | 17 December 2026 |
+| As of | 18 December 2026 |
 | Track record start | 21 April 2026 |
 | Starting capital | $100,000 |
-| Current NAV | $111,239.32 |
-| Return since start | +11.24% |
+| Current NAV | $112,516.27 |
+| Return since start | +12.52% |
 | Peak NAV | $116,845.16 |
 | Maximum drawdown (daily closes, broker history) | 7.31% |
 | Strategy | Quality equities + covered-call income |
